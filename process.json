@@ -1,0 +1,16 @@
+{
+    "versao": 1,
+    "codigoTransmissao": "d9b1c8e5-9a3e-4c8b-9f0e-2a1b2c3d4e5f",
+    "codigoProcesso": "abc12345-6789-0def-1234-56789abcdef0",
+    "codigoMft": "mft-9876543210",
+    "codigoCaixaPostal": "cp-1234567890",
+    "codigoProduto": "produtor-001",
+    "codigoCliente": "cliente-001",
+    "tipoIdentificadorCliente": "ID",
+    "caminhoArquivo": "s3://bucket/pasta/arquivo.txt",
+    "nomeArquivo": "arquivo.txt",
+    "tamanhoArquivo": 1024,
+    "nomeArquivoOriginal": "arquivo_original.txt",
+    "tamanhoArquivoOriginal": 2048,
+    "dataCriacao": "2024-06-01T12:00:00Z"
+}

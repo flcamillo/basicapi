@@ -1,0 +1,19 @@
+# para subir a stack completa do grafana para open telemetry
+docker run -d -p 3000:3000 -p 4317:4317 -p 4318:4318 --rm --name lgtm -ti grafana/otel-lgtm:latest
+
+# gerar credenciais na aws
+aws sts get-session-token --duration-seconds 7200 --profile terraform_user
+set AWS_ACCESS_KEY_ID=
+set AWS_SECRET_ACCESS_KEY=
+set AWS_SESSION_TOKEN=
+
+# para rodar a API
+go build
+set OTEL_SERVICE_NAME=api
+set SQS_QUEUE_URL=https://sqs.sa-east-1.amazonaws.com/12345678900/teste
+set LISTENING_PORT=9000
+api
+
+# exemplo de chamada da API
+curl -X GET http://localhost:9000/health
+curl -X POST -H "Content-Type:application/json" -d @process.json http://localhost:9000/process
